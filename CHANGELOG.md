@@ -1,3 +1,53 @@
+# [2.0.0-beta.6](https://github.com/camomillacms/mapo-integrations-camomilla/compare/v2.0.0-beta.5...v2.0.0-beta.6) (2026-09-02)
+
+
+### Features
+
+* add MediaAdapter migrated from main mapo-new ([635daae](https://github.com/camomillacms/mapo-integrations-camomilla/commit/635daaed938ad27ca042bc5bbedb4585e990b583))
+
+# [2.0.0-beta.5](https://github.com/camomillacms/mapo-integrations-camomilla/compare/v2.0.0-beta.4...v2.0.0-beta.5) (2026-09-02)
+
+
+### Bug Fixes
+
+* fix OPTION methon in proxy ([1069da9](https://github.com/camomillacms/mapo-integrations-camomilla/commit/1069da99e5da2836428793c97cca8ec74d64ce89))
+
+# [2.0.0-beta.4](https://github.com/camomillacms/mapo-integrations-camomilla/compare/v2.0.0-beta.3...v2.0.0-beta.4) (2026-08-26)
+
+
+### Bug Fixes
+
+* fix baseurl redirects ([5f9916e](https://github.com/camomillacms/mapo-integrations-camomilla/commit/5f9916ed2c0bc4d907c5a9b46f557cdc7cf143ac))
+
+# [2.0.0-beta.3](https://github.com/camomillacms/mapo-integrations-camomilla/compare/v2.0.0-beta.2...v2.0.0-beta.3) (2026-07-29)
+
+
+### Features
+
+* add support for skipPaths in Camomilla integration and update path rewrites for menus ([b489dee](https://github.com/camomillacms/mapo-integrations-camomilla/commit/b489deeee561240a0bec939de6c28010ac442d0d))
+
+# [2.0.0-beta.2](https://github.com/camomillacms/mapo-integrations-camomilla/compare/v2.0.0-beta.1...v2.0.0-beta.2) (2026-07-16)
+
+
+### Bug Fixes
+
+* publish real packages not stub ([bee1125](https://github.com/camomillacms/mapo-integrations-camomilla/commit/bee11255513777f0cb255791d784b2cdfe2415c0))
+
+# [2.0.0-beta.1](https://github.com/camomillacms/mapo-integrations-camomilla/compare/v1.0.0...v2.0.0-beta.1) (2026-07-07)
+
+
+* feat!: rewrite Camomilla integration as a Nuxt 4 module ([2a93ce0](https://github.com/camomillacms/mapo-integrations-camomilla/commit/2a93ce060d88bdad845bb188b6844f835f2b5ba1))
+
+
+### Bug Fixes
+
+* update repository URL in package.json ([a7e6d68](https://github.com/camomillacms/mapo-integrations-camomilla/commit/a7e6d68ec6d093c1d26565310440b902c189b4b9))
+
+
+### BREAKING CHANGES
+
+* drops the Nuxt 2 module and the @mapomodule lerna layout; requires nuxt >= 4.
+
 # Change Log
 
 All notable changes to this project will be documented in this file.
