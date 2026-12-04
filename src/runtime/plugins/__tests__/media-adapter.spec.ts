@@ -42,6 +42,21 @@ describe("camomilla media adapter — mime filter", () => {
   });
 });
 
+describe("camomilla media adapter — page size", () => {
+  // Camomilla reads the page size from `items`: a `page_size` would be dropped
+  // and the library would stay at the view's 18 media per page.
+  it("sends the page size as items", () => {
+    expect(listParams({ page: 2, pageSize: 50 })).toEqual({
+      page: 2,
+      items: 50,
+    });
+  });
+
+  it("leaves the size to Camomilla when none is asked", () => {
+    expect(listParams({ page: 1 }).items).toBeUndefined();
+  });
+});
+
 describe("camomilla media adapter — folder dialect", () => {
   it("normalizes title/updir to the canonical name/parent", () => {
     const parsed = camomillaMediaAdapter.parseRootResponse!({

@@ -3,6 +3,7 @@
  * `@mapomodule/uikit` to speak Camomilla's media API dialect:
  *
  *   - mime filter     → `fltr=` (Camomilla filter syntax)
+ *   - page size       → `items` (Camomilla's paginator ignores `page_size`)
  *   - detail params   → `language_code` (per-language media metadata)
  *   - folder payloads → `{ title, slug, updir }` instead of `{ name, parent }`
  *   - folder reads    → normalized back to the canonical `{ name, parent, path }`
@@ -19,6 +20,7 @@ import { defineNuxtPlugin } from "nuxt/app";
 
 interface MediaListParamsContext {
   page?: number;
+  pageSize?: number;
   search?: string;
   mime?: string | null;
   all?: boolean;
@@ -100,6 +102,9 @@ export const camomillaMediaAdapter: MediaAdapter = {
   buildListParams(ctx) {
     const params: Record<string, unknown> = {};
     if (ctx.page != null) params.page = ctx.page;
+    // Camomilla's PaginateStackMixin reads the page size from `items`; the
+    // media folders view defaults to 18 and sets no upper limit.
+    if (ctx.pageSize != null) params.items = ctx.pageSize;
     if (ctx.search) params.search = ctx.search;
     if (ctx.all) params.all = true;
     if (ctx.mime) params.fltr = mimeFilter(ctx.mime);
