@@ -1,3 +1,10 @@
+# [2.0.0-beta.8](https://github.com/camomillacms/mapo-integrations-camomilla/compare/v2.0.0-beta.7...v2.0.0-beta.8) (2026-12-11)
+
+
+### Features
+
+* send the media page size as items ([ad59d56](https://github.com/camomillacms/mapo-integrations-camomilla/commit/ad59d5686d85935f4c4e4f6099abcbcb59b6510c))
+
 # [2.0.0-beta.7](https://github.com/camomillacms/mapo-integrations-camomilla/compare/v2.0.0-beta.6...v2.0.0-beta.7) (2026-10-29)
 
 
